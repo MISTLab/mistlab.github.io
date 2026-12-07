@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:09:12.850Z",
+  "generated_at": "2026-12-07T03:09:05.796Z",
   "total": 92,
   "publications": [
     {
@@ -55,7 +55,7 @@
       "year": "2026",
       "venue": "",
       "doi": "https://doi.org/10.1007/978-3-032-26123-6_39",
-      "authors": "K. Soma, M. S. Talamali, G. Miyauchi, G. Beltrame, H. Hamann, R. Groß",
+      "authors": "Giovanni Beltrame et al.",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -71,7 +71,7 @@
       "year": "2025",
       "venue": "IEEE Robotics and Automation Letters",
       "doi": "https://doi.org/10.1109/LRA.2025.3606349",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "H. Zhao, A. Pacheco, G. Beltrame, X. Liu, M. Dorigo, G. Dudek",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -79,7 +79,7 @@
       "year": "2025",
       "venue": "IEEE Robotics and Automation Letters",
       "doi": "https://doi.org/10.1109/LRA.2025.3532158",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "V. S. Varadharajan, G. Beltrame",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -95,7 +95,7 @@
       "year": "2025",
       "venue": "",
       "doi": "https://doi.org/10.1007/978-3-031-85859-8_26",
-      "authors": "S. E. Marjani Bajestani, G. Beltrame",
+      "authors": "Giovanni Beltrame et al.",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -279,7 +279,7 @@
       "year": "2020",
       "venue": "IEEE Robotics and Automation Letters",
       "doi": "https://doi.org/10.1109/LRA.2020.2967681",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "P.-Y. Lajoie, B. Ramtoula, Y. Chang, L. Carlone, G. Beltrame",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -311,7 +311,7 @@
       "year": "2019",
       "venue": "Autonomous Robots",
       "doi": "https://doi.org/10.1007/s10514-018-9807-5",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "G. Li, D. St-Onge, C. Pinciroli, A. Gasparri, E. Garone, G. Beltrame",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -335,7 +335,7 @@
       "year": "2018",
       "venue": "PLOS ONE",
       "doi": "https://doi.org/10.1371/journal.pone.0202337",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "J. Panerati, N. Schwind, S. Zeltner, K. Inoue, G. Beltrame",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -351,7 +351,7 @@
       "year": "2016",
       "venue": "IEEE Transactions on Components, Packaging and Manufacturing Technology",
       "doi": "https://doi.org/10.1109/TCPMT.2016.2599100",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "A. Fourmigue, G. Beltrame, G. Nicolescu",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
